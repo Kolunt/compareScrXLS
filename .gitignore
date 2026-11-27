@@ -1,0 +1,11 @@
+# Local data (not for repo)
+фото кодов/
+*.zip
+*.xlsx
+report.txt
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
